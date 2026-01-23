@@ -36,6 +36,9 @@
 		<springdoc-openapi.version>2.6.0</springdoc-openapi.version>
 		<!-- Override Flyway version to support PostgreSQL 17 -->
 		<flyway.version>10.10.0</flyway.version>
+<!--        a token has to be a user token-->
+		<sonar.host.url>http://localhost:9000</sonar.host.url>
+		<sonar.token>squ_329bc0922762c1300fe9b2a72e06b4f1d8b63729</sonar.token>
 	</properties>
 	<dependencies>
 		<!-- Spring Boot Starters -->
@@ -154,6 +157,13 @@
 					</compilerArgs>
 				</configuration>
 			</plugin>
+
+			<plugin>
+				<groupId>org.sonarsource.scanner.maven</groupId>
+				<artifactId>sonar-maven-plugin</artifactId>
+				<version>4.0.0.4121</version>
+			</plugin>
+
 		</plugins>
 	</build>
 </project>
