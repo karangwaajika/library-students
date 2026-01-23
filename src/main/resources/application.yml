@@ -2,9 +2,10 @@ spring:
   application:
     name: students
   datasource:
-    url: ${SPRING_DATASOURCE_URL}
-    username: ${SPRING_DATASOURCE_USERNAME}
-    password: ${SPRING_DATASOURCE_PASSWORD}
+    url: jdbc:mysql://localhost:${APP_DNOC_DATABASE_PORT}/${APP_DNOC_DATABASE}
+    username: ${APP_DNOC_DATABASE_USER}
+    password: ${APP_DNOC_DATABASE_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
     hibernate:
